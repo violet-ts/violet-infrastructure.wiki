@@ -9,6 +9,8 @@
 
 [GitHub App の準備](./GitHub-App-の準備)、[環境変数ファイルの準備](./環境変数ファイルの準備)を行い、
 
+- `violet-manager-${MANAGER_NAMESPACE}` という名前のワークスペースをローカル実行モードで Terraform Cloud に作成
+  - ローカル実行モードにするには、作成後、Settings->General Settings->Execution Mode を Local に変更します
 - `pnpm i`: もしまだであれば
 - `git status`: ステージに上げていない変更があると成功しないので確認してください
 - `pnpm --dir=./pkg/def-manager cdktf:deploy`: ビルド等必要なものはすべて自動で走るのでこれのみ実行します
