@@ -10,7 +10,8 @@
 [GitHub App の準備](./GitHub-App-の準備)、[環境変数ファイルの準備](./環境変数ファイルの準備)を行い、
 
 - `pnpm i`: もしまだであれば
-- `pnpm --dir=./pkg/def-manager cdktf:deploy`
+- `git status`: ステージに上げていない変更があると成功しないので確認してください
+- `pnpm --dir=./pkg/def-manager cdktf:deploy`: ビルド等必要なものはすべて自動で走るのでこれのみ実行します
 
 とします。 API Gateway の webhook 用のエンドポイントが表示されるので、一時的に入れていた値を書き換えます。
 
